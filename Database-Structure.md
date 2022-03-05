@@ -1,1 +1,1 @@
-![MGMovies Schema](https://ibb.co/KDsZxzk)
+[DB Schema](https://ibb.co/KDsZxzk)
