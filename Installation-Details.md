@@ -11,4 +11,5 @@ currently if there's no Redis server available an exception will be thrown:
 `docker run --name rdb -p 6379:6379 redis`  
 `docker exec rdb redis-cli`  
 Redis connection details are set in the .env file in project root under REDIS_HOST, REDIS_PASSWORD, REDIS_PORT  
+5. Create mysql database, ex. `CREATE DATABASE mgmovies;`
 5. `php artisan migrate`
