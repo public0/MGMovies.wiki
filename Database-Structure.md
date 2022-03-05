@@ -1,1 +1,1 @@
-Click -> [DB Schema](https://ibb.co/KDsZxzk)
+Ctrl + Click to open in new tab -> [DB Schema](https://ibb.co/KDsZxzk)
