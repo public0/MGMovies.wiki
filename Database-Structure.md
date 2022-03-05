@@ -1,1 +1,1 @@
-[DB Schema](https://ibb.co/KDsZxzk)
+Click -> [DB Schema](https://ibb.co/KDsZxzk)
